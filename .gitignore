@@ -1,0 +1,9 @@
+.Renviron
+.Rhistory
+.RData
+.Rproj.user/
+rsconnect/
+API_Script.zsh
+grovestreams_data/
+latest_sensors.json
+.DS_Store
