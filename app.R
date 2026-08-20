@@ -270,7 +270,7 @@ ui <- fluidPage(
   div(
     class = "app-header",
     h2("Mud Painting Live Sensor Display"),
-    p("Real-time environmental readings from the mud painting installation, shown on a shared time course.")
+    p("Real-time environmental readings from the mud painting installation, shown on a shared 24 hour time course (EST).")
   ),
 
   uiOutput("data_status_ui"),
