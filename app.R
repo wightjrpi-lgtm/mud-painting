@@ -50,7 +50,7 @@ process_sensor_data <- function(raw) {
     Time = as.POSIXct(
       as.numeric(raw$time) / 1000,
       origin = "1970-01-01",
-      tz = "UTC"
+      tz = "America/New_York"
     ),
     stream_id = as.character(raw$streamId),
     value = suppressWarnings(as.numeric(raw$data))
